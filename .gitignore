@@ -1,0 +1,10 @@
+data/
+__pycache__/
+.DS_Store
+*.parquet
+*.csv
+data/
+__pycache__/
+.DS_Store
+*.parquet
+*.csv

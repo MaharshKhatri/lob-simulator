@@ -1,0 +1,15 @@
+simulation:
+  duration_seconds: 3600      # 1 hour of trading
+  seed: 42
+  arrival_rate_poisson: 10.0  # orders per second
+  cancel_rate: 0.3            # probability an order is cancelled before fill
+  tick_size: 0.01
+  initial_mid_price: 100.0
+  volatility_per_second: 0.0001
+
+market_maker:
+  inventory_target: 0
+  risk_aversion: 0.1          # gamma in Avellaneda-Stoikov
+  horizon_seconds: 60
+  order_size: 100
+  spread_multiplier: 1.5      # widen spread by this factor
